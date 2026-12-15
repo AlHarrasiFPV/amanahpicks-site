@@ -31,7 +31,7 @@ def page(title, desc, body, root=""):
 <footer><div class="wrap">
 <p>&copy; 2026 Amanah Picks &middot; Honest, halal gift guides for Muslim families everywhere.
 <span class="ar">&middot; أمانة في كل توصية</span></p>
-<p><a href="{root}about.html">About</a> &middot; <a href="{root}disclosure.html">Affiliate disclosure</a> &middot; <a href="{root}privacy.html">Privacy policy</a></p>
+<p><a href="{root}about.html">About</a> &middot; <a href="{root}disclosure.html">Affiliate disclosure</a> &middot; <a href="{root}privacy.html">Privacy policy</a> &middot; <a href="https://www.instagram.com/amanahpicks/">Instagram</a></p>
 </div></footer>
 </body>
 </html>
