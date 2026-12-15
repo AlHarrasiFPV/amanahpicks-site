@@ -19,6 +19,7 @@ def page(title, desc, body, root=""):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
 <meta name="awin-verification" content="Awin">
+<meta name="mitgo-verification" content="4cdde6a9-db43-48da-88b0-a9b099de56fa" />
 <meta name="description" content="{desc}">
 <link rel="stylesheet" href="{root}style.css">
 </head>
