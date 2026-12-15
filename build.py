@@ -1,0 +1,219 @@
+"""Builds the Amanah Picks static site into the repo folder given as argv[1]."""
+import os
+import sys
+
+OUT = sys.argv[1]
+
+DISCLOSURE_LINE = (
+    '<p class="note"><strong>Disclosure:</strong> some links on Amanah Picks may be affiliate links. '
+    'If you buy through them we may earn a small commission, at no extra cost to you. '
+    'We only recommend halal products. <a href="{root}disclosure.html">Read more</a>.</p>'
+)
+
+
+def page(title, desc, body, root=""):
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<meta name="awin-verification" content="Awin">
+<meta name="description" content="{desc}">
+<link rel="stylesheet" href="{root}style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="logo" href="{root}index.html">Amanah <span>Picks</span></a>
+<nav><a href="{root}index.html#guides">Guides</a><a href="{root}about.html">About</a><a href="{root}disclosure.html">Disclosure</a></nav>
+</div></header>
+{body}
+<footer><div class="wrap">
+<p>&copy; 2026 Amanah Picks &middot; Honest, halal gift guides for Muslim families everywhere.
+<span class="ar">&middot; أمانة في كل توصية</span></p>
+<p><a href="{root}about.html">About</a> &middot; <a href="{root}disclosure.html">Affiliate disclosure</a></p>
+</div></footer>
+</body>
+</html>
+"""
+
+
+def write(path, html):
+    full = os.path.join(OUT, path)
+    os.makedirs(os.path.dirname(full), exist_ok=True)
+    with open(full, "w", encoding="utf-8") as f:
+        f.write(html)
+
+
+GUIDES = [
+    ("guides/ramadan-gift-ideas.html", "Ramadan", "Ramadan gift ideas 2027",
+     "Thoughtful, halal Ramadan gifts for family, friends, kids and new Muslims."),
+    ("guides/best-prayer-mats.html", "Prayer", "How to choose a prayer mat (and our picks by need)",
+     "Thick, travel, kids' and elderly-friendly prayer mats: what to look for before you buy."),
+    ("guides/modest-eid-outfits-under-50.html", "Eid", "Modest Eid outfits under $50",
+     "Abayas, kaftans, thobes and kids' Eid clothes that look special without overspending."),
+]
+
+# ---------- Home ----------
+cards = "".join(
+    f'<a class="card" href="{p}"><div class="tag">{tag}</div><h3>{t}</h3><p>{d}</p></a>'
+    for p, tag, t, d in GUIDES
+)
+home = f"""<main class="wrap">
+<section class="hero">
+<h1>Honest, halal gift guides for Muslim families everywhere</h1>
+<p>Prayer mats, Qurans, modest wear, Ramadan and Eid gifts: hand-picked, clearly explained, and always halal.
+No alcohol, nothing 18+, no gambling, no interest-based finance. Ever.</p>
+<p class="ar">دليل هدايا حلال وصادق للعائلات المسلمة حول العالم</p>
+</section>
+<h2 id="guides">Latest guides</h2>
+<div class="grid">{cards}</div>
+{DISCLOSURE_LINE.format(root="")}
+</main>"""
+write("index.html", page("Amanah Picks: halal gift guides for Muslim families",
+                         "Honest, halal gift guides: prayer mats, modest wear, Ramadan and Eid gifts.", home))
+
+# ---------- Ramadan gifts ----------
+ramadan = f"""<main class="wrap"><article>
+<div class="tag">Ramadan</div>
+<h1>Ramadan gift ideas 2027</h1>
+<p>Ramadan 2027 is expected to begin around 8 February (the exact date depends on the moon sighting).
+A good Ramadan gift helps someone worship, reflect or share. Here are ideas by person, with what to look for.</p>
+{DISCLOSURE_LINE.format(root="../")}
+<p class="note">How we pick: we compare materials, sizes, seller ratings and return policies. We say clearly when we have not used a product ourselves.</p>
+
+<h2>For parents and grandparents</h2>
+<div class="pick"><h3>A large-print Quran with a sturdy stand</h3>
+<p class="who">Best for: eyesight that is not what it was</p>
+<p>Look for clear Uthmani script, thick paper that does not show through, and a wooden or acrylic rehal (stand) that folds flat.</p></div>
+<div class="pick"><h3>A padded prayer mat or prayer chair</h3>
+<p class="who">Best for: sore knees or back</p>
+<p>Foam-padded mats (10 mm or more) or a low prayer stool make long Taraweeh prayers easier. See our <a href="best-prayer-mats.html">prayer mat guide</a>.</p></div>
+
+<h2>For the home</h2>
+<div class="pick"><h3>A Ramadan calendar or countdown for the family</h3>
+<p class="who">Best for: families with children</p>
+<p>Wooden or fabric calendars with 30 pockets, filled with a small good deed or dua each day, build habits kids remember.</p></div>
+<div class="pick"><h3>Dates and a serving set</h3>
+<p class="who">Best for: hosts of iftar</p>
+<p>Quality dates (Ajwa, Medjool, Khalas) with a simple serving tray are a classic gift that always gets used.</p></div>
+
+<h2>For kids</h2>
+<div class="pick"><h3>Islamic story books and activity books</h3>
+<p class="who">Best for: ages 3 to 10</p>
+<p>Choose books with authentic stories of the Prophets and simple duas. Activity books (colouring, sticker charts for fasting) keep young ones involved.</p></div>
+<div class="pick"><h3>A kids' prayer mat</h3>
+<p class="who">Best for: little ones copying their parents</p>
+<p>Small, light and washable. Choose designs without images of people or animals.</p></div>
+
+<h2>For friends, colleagues and new Muslims</h2>
+<div class="pick"><h3>A pocket dhikr counter or tasbih</h3>
+<p>Simple, useful and affordable. Wooden or stone beads, or a small digital counter.</p></div>
+<div class="pick"><h3>A printable or digital Ramadan planner</h3>
+<p>Planners for Quran reading, duas and daily goals. Look for Arabic and English versions.</p></div>
+<div class="pick"><h3>An attar (alcohol-free perfume oil)</h3>
+<p>Check the label says alcohol-free. Musk, oud and rose are popular choices.</p></div>
+
+<h2>Tips before you buy</h2>
+<ul>
+<li>Order by mid-January: international shipping can take 2 to 4 weeks before Ramadan.</li>
+<li>Check the return policy, especially for clothing and Qurans with printing errors.</li>
+<li>Avoid gifts with images of living beings for Islamic items.</li>
+</ul>
+</article></main>"""
+write(GUIDES[0][0], page("Ramadan gift ideas 2027 | Amanah Picks", GUIDES[0][3], ramadan, root="../"))
+
+# ---------- Prayer mats ----------
+mats = f"""<main class="wrap"><article>
+<div class="tag">Prayer</div>
+<h1>How to choose a prayer mat (and our picks by need)</h1>
+<p>A prayer mat is used five times a day, so small details matter: thickness, size, grip and how easy it is to clean.</p>
+{DISCLOSURE_LINE.format(root="../")}
+
+<h2>What to look for</h2>
+<ul>
+<li><strong>Thickness:</strong> 5 to 8 mm is standard. 10 mm or more (foam or memory foam) helps sore knees.</li>
+<li><strong>Size:</strong> about 70 x 110 cm for adults. Taller people should look for 120 cm or longer.</li>
+<li><strong>Non-slip back:</strong> essential on tile or wooden floors.</li>
+<li><strong>Material:</strong> velvet and chenille feel soft; cotton and jute breathe well in hot climates.</li>
+<li><strong>Cleaning:</strong> machine-washable mats are best for kids and travel.</li>
+<li><strong>Design:</strong> simple patterns with no images of living beings, and a clear direction marker.</li>
+</ul>
+
+<h2>Picks by need</h2>
+<div class="pick"><h3>Padded mat for knees and joints</h3>
+<p class="who">Look for: 10 to 20 mm foam, firm (not squishy) so you stay stable in sujood</p></div>
+<div class="pick"><h3>Travel mat</h3>
+<p class="who">Look for: thin, folds into a pouch, ideally with a small compass or Qibla card</p></div>
+<div class="pick"><h3>Kids' mat</h3>
+<p class="who">Look for: small size, light, washable, bright colours without images of people or animals</p></div>
+<div class="pick"><h3>Prayer chair or stool</h3>
+<p class="who">For: elderly or anyone who cannot do sujood on the floor; choose a stable, foldable frame</p></div>
+<div class="pick"><h3>Gift-boxed set</h3>
+<p class="who">For: weddings, Eid and new Muslims; usually a mat, tasbih and Quran or dua book</p></div>
+
+<p>We will add specific products with honest notes as we compare them. If we have not used a product ourselves, we will say so.</p>
+</article></main>"""
+write(GUIDES[1][0], page("How to choose a prayer mat | Amanah Picks", GUIDES[1][3], mats, root="../"))
+
+# ---------- Eid outfits ----------
+eid = f"""<main class="wrap"><article>
+<div class="tag">Eid</div>
+<h1>Modest Eid outfits under $50</h1>
+<p>Eid clothes should feel special without costing a fortune. Here is how to find modest outfits for the whole family under about $50 each.</p>
+{DISCLOSURE_LINE.format(root="../")}
+
+<h2>For women</h2>
+<div class="pick"><h3>Open abaya over a simple dress</h3>
+<p>The most versatile choice: wear it again all year. Look for crepe or nidha fabric, which drapes well and does not wrinkle easily.</p></div>
+<div class="pick"><h3>Kaftan or jalabiya</h3>
+<p>Comfortable for long family visits. Choose loose cuts and non-sheer fabric, and check the length in the size chart.</p></div>
+<div class="pick"><h3>A new hijab to match</h3>
+<p>Jersey for everyday comfort, chiffon for occasions. A set of two or three colours often costs less than single scarves.</p></div>
+
+<h2>For men</h2>
+<div class="pick"><h3>Thobe or dishdasha</h3>
+<p>Cotton blends are cooler and easier to iron. Check sleeve and length measurements, as sizes vary by country.</p></div>
+<div class="pick"><h3>Kurta set</h3>
+<p>A good option under $50, especially in cotton or linen blends.</p></div>
+
+<h2>For kids</h2>
+<div class="pick"><h3>Matching family colours</h3>
+<p>Kids love matching their parents. Choose soft fabrics and easy fastenings for little ones.</p></div>
+
+<h2>Shopping tips</h2>
+<ul>
+<li>Order at least 3 weeks before Eid if the seller ships internationally.</li>
+<li>Read the size chart, not just S/M/L: modest-wear sizes differ between brands.</li>
+<li>Check the fabric is not see-through, and the length covers properly.</li>
+</ul>
+</article></main>"""
+write(GUIDES[2][0], page("Modest Eid outfits under $50 | Amanah Picks", GUIDES[2][3], eid, root="../"))
+
+# ---------- About ----------
+about = """<main class="wrap"><article>
+<h1>About Amanah Picks</h1>
+<p><strong>Amanah</strong> (أمانة) means trust. Amanah Picks is a small, independent guide to halal lifestyle products for Muslim families around the world: prayer essentials, Islamic books, modest clothing, halal skincare, gifts for Ramadan and Eid, and more.</p>
+<h2>Our rules</h2>
+<ul>
+<li>We only recommend halal products. Never alcohol, adult products, gambling, or interest-based finance.</li>
+<li>We are honest: no fake reviews, no invented test results, no fake urgency. If we have not used a product, we say so.</li>
+<li>We clearly disclose affiliate links.</li>
+</ul>
+<h2>Contact</h2>
+<p>Suggestions and corrections are welcome. A contact email is coming soon.</p>
+</article></main>"""
+write("about.html", page("About | Amanah Picks", "About Amanah Picks and our halal, honest rules.", about))
+
+# ---------- Disclosure ----------
+disc = """<main class="wrap"><article>
+<h1>Affiliate disclosure</h1>
+<p>Amanah Picks takes part in affiliate programs. This means some links on this site are affiliate links: if you click one and buy something, the store may pay us a small commission. You pay the normal price; the commission does not cost you anything extra.</p>
+<p>Commissions help us keep writing free guides. They never decide what we recommend: we only feature products that are halal and that we believe are good value, and we say when we have not used a product ourselves.</p>
+<p>We do not promote alcohol, adult products, gambling, or interest-based finance, whatever the commission.</p>
+</article></main>"""
+write("disclosure.html", page("Affiliate disclosure | Amanah Picks", "How Amanah Picks uses affiliate links.", disc))
+
+write(".nojekyll", "")
+write("README.md", "# Amanah Picks\n\nStatic site for Amanah Picks (halal gift guides). Plain HTML and CSS, served by GitHub Pages.\n")
+print("built")
