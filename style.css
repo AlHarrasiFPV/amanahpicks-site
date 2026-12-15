@@ -1,0 +1,30 @@
+:root{--ink:#1f2a2a;--muted:#5b6b69;--bg:#fbf8f2;--card:#fff;--accent:#1f6f5c;--gold:#b8893b;--line:#e7e0d2}
+*{box-sizing:border-box}
+body{margin:0;font-family:Georgia,"Times New Roman",serif;color:var(--ink);background:var(--bg);line-height:1.65}
+a{color:var(--accent)}
+header{border-bottom:1px solid var(--line);background:var(--card)}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+.bar{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:16px;flex-wrap:wrap}
+.logo{font-size:1.4rem;font-weight:bold;text-decoration:none;color:var(--ink)}
+.logo span{color:var(--gold)}
+nav a{margin-left:18px;text-decoration:none;font-family:system-ui,sans-serif;font-size:.95rem;color:var(--muted)}
+nav a:hover{color:var(--accent)}
+.hero{padding:56px 0 32px}
+.hero h1{font-size:2.3rem;line-height:1.2;margin:0 0 12px}
+.hero p{font-size:1.15rem;color:var(--muted);max-width:640px}
+.ar{font-family:"Noto Naskh Arabic","Amiri",serif;direction:rtl}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin:24px 0 48px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px;text-decoration:none;color:var(--ink)}
+.card:hover{border-color:var(--gold)}
+.card h3{margin:0 0 6px}
+.card p{margin:0;color:var(--muted);font-family:system-ui,sans-serif;font-size:.95rem}
+.tag{font-family:system-ui,sans-serif;font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--gold)}
+article{padding:40px 0 56px}
+article h1{font-size:2rem;line-height:1.25}
+article h2{margin-top:2em;border-bottom:1px solid var(--line);padding-bottom:4px}
+.note{background:#f3efe4;border-left:4px solid var(--gold);padding:12px 16px;font-family:system-ui,sans-serif;font-size:.92rem;border-radius:4px}
+.pick{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 20px;margin:16px 0}
+.pick h3{margin:.2em 0}
+.pick .who{font-family:system-ui,sans-serif;font-size:.9rem;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:24px 0;font-family:system-ui,sans-serif;font-size:.85rem;color:var(--muted)}
+footer a{color:var(--muted)}
