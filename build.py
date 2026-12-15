@@ -55,6 +55,94 @@ GUIDES = [
      "Abayas, kaftans, thobes and kids' Eid clothes that look special without overspending."),
 ]
 
+# ---------- Extra guides (added 15 Dec 2026) ----------
+EXTRA = [
+ ("guides/gifts-for-parents.html", "Family", "Gifts for parents and grandparents",
+  "Comfortable, meaningful gifts for the ones who taught us to pray.",
+  """<p>The best gifts for parents and grandparents make daily worship easier or bring the family together. Here is what to look for, by need.</p>
+{DISC}
+<h2>For comfort in prayer</h2>
+<div class="pick"><h3>Padded prayer mat</h3><p class="who">Best for: sore knees</p><p>Choose firm foam of 10 mm or more so they stay stable in sujood. See our <a href="best-prayer-mats.html">prayer mat guide</a>.</p></div>
+<div class="pick"><h3>Prayer chair or low stool</h3><p class="who">Best for: anyone who prays seated</p><p>Look for a stable, foldable frame with a backrest and non-slip feet.</p></div>
+<h2>For reading and reflection</h2>
+<div class="pick"><h3>Large-print Quran with a stand</h3><p>Clear script, thick paper and a folding wooden stand. See <a href="how-to-choose-a-quran.html">how to choose a Quran</a>.</p></div>
+<div class="pick"><h3>Book of duas or tafsir in their language</h3><p>Pick the language they read most comfortably, not the one we think they should read.</p></div>
+<h2>For everyday use</h2>
+<div class="pick"><h3>Alcohol-free attar set</h3><p>Small bottles of musk, oud or rose. See our <a href="alcohol-free-attar.html">attar buying guide</a>.</p></div>
+<div class="pick"><h3>A warm, simple prayer shawl or thobe</h3><p>Natural fabrics, easy to wash, in their usual size (check the size chart).</p></div>
+<h2>Tips</h2><ul><li>Practical beats fancy: they will use a good mat every day.</li><li>Add a handwritten note; it is often the part they keep.</li></ul>"""),
+ ("guides/kids-ramadan-ideas.html", "Kids", "Kids' Ramadan: gifts and activities",
+  "Calendars, books and small traditions that make Ramadan the month children look forward to.",
+  """<p>Children remember Ramadan by its traditions. These ideas help them take part at their own level.</p>
+{DISC}
+<h2>Countdown and calendars</h2>
+<div class="pick"><h3>30-day Ramadan calendar</h3><p class="who">Ages 3 to 10</p><p>Fill each pocket with a small good deed, a short dua or a date. Wooden and fabric calendars can be reused every year.</p></div>
+<h2>Books</h2>
+<div class="pick"><h3>Stories of the Prophets</h3><p>Choose books based on authentic sources, with simple language and no images of the Prophets.</p></div>
+<div class="pick"><h3>Activity and colouring books</h3><p>Fasting charts, sticker rewards and simple dua cards keep younger children involved.</p></div>
+<h2>Their own prayer space</h2>
+<div class="pick"><h3>Kids' prayer mat and tasbih</h3><p>Small, light and washable, in designs without images of people or animals.</p></div>
+<h2>Family traditions (free)</h2>
+<ul><li>Let them hand out dates at iftar.</li><li>A "kindness jar": one note for each good deed.</li><li>Read one short surah together after Maghrib.</li></ul>"""),
+ ("guides/alcohol-free-attar.html", "Fragrance", "Alcohol-free attar: how to buy",
+  "Not every perfume is alcohol-free. Three quick checks before you buy attar or oud.",
+  """<p>Attar is a concentrated perfume oil, traditionally made without alcohol. Many modern perfumes, including some sold as "oud", are alcohol-based sprays. Here is how to tell the difference.</p>
+{DISC}
+<h2>Three checks before you buy</h2>
+<ol><li><strong>Read the ingredients.</strong> Avoid "alcohol", "alcohol denat.", "ethanol" or "SD alcohol". Perfume oils list a carrier oil instead.</li>
+<li><strong>Look at the format.</strong> Roll-on bottles and small dabber bottles are usually oils. Spray bottles are usually alcohol-based.</li>
+<li><strong>Ask the seller if unsure.</strong> A good seller will confirm in writing.</li></ol>
+<h2>Popular scent families</h2>
+<div class="pick"><h3>Musk</h3><p>Clean and soft; a safe gift if you don't know their taste.</p></div>
+<div class="pick"><h3>Oud</h3><p>Rich and woody; strong, so a little goes a long way.</p></div>
+<div class="pick"><h3>Rose and amber</h3><p>Warm and sweet; popular for Eid.</p></div>
+<p>We only link to attars the seller describes as alcohol-free, and we check each listing before adding it.</p>"""),
+ ("guides/iftar-host-gifts.html", "Ramadan", "Gifts for an iftar host",
+  "Thoughtful gifts to bring when you're invited to iftar, from dates to serving sets.",
+  """<p>Invited to iftar? A small gift thanks your host. The best ones get used every evening of Ramadan.</p>
+{DISC}
+<div class="pick"><h3>Quality dates</h3><p>Ajwa, Medjool or Khalas in a nice box. Check the packing date and origin.</p></div>
+<div class="pick"><h3>A dates and coffee serving set</h3><p>A simple tray, small bowls or a dallah (Arabic coffee pot) is a lasting reminder of your visit.</p></div>
+<div class="pick"><h3>Bakhoor or an incense burner</h3><p>Popular in the Gulf for welcoming guests. Choose a stable, heat-safe burner.</p></div>
+<div class="pick"><h3>Something for their children</h3><p>A small book or calendar for the kids always wins the parents over. See <a href="kids-ramadan-ideas.html">kids' Ramadan ideas</a>.</p></div>
+<h2>Etiquette tips</h2><ul><li>Arrive a little before Maghrib, not right at the adhan.</li><li>Bring dates or water if you're unsure; they are always welcome.</li></ul>"""),
+ ("guides/how-to-choose-a-quran.html", "Quran", "How to choose a Quran (for yourself or as a gift)",
+  "Script, size, translation and paper: what to check before buying a Quran.",
+  """<p>A Quran is a gift that is read for years. These details make the difference.</p>
+{DISC}
+<h2>What to check</h2>
+<ul><li><strong>Script:</strong> Uthmani (used in most Arab countries) or Indo-Pak (common in South Asia). Pick the one the reader learned with.</li>
+<li><strong>Size:</strong> pocket for travel, standard for daily reading, large print for older eyes.</li>
+<li><strong>Translation:</strong> Arabic only, or with a translation in their language. Check the translator is well known.</li>
+<li><strong>Colour-coded tajweed:</strong> helpful for learners and children.</li>
+<li><strong>Paper and binding:</strong> thick paper that doesn't show through, and a sewn binding that lies flat.</li>
+<li><strong>Printer:</strong> reputable printers check for errors; look for a certification page.</li></ul>
+<h2>Good to add</h2>
+<div class="pick"><h3>A folding stand (rehal)</h3><p>Wooden or acrylic, keeps the Quran off the floor.</p></div>
+<div class="pick"><h3>A cover or pouch</h3><p>Protects it in a bag or on a shelf.</p></div>"""),
+ ("guides/gifts-for-new-muslims.html", "Gifts", "Gifts for new Muslims (reverts)",
+  "Simple, practical gifts that help a new Muslim learn and feel welcome.",
+  """<p>A new Muslim is learning a lot at once. The best gifts are simple, practical and in their own language.</p>
+{DISC}
+<div class="pick"><h3>A Quran with translation</h3><p>In their first language, with clear Arabic. See <a href="how-to-choose-a-quran.html">how to choose a Quran</a>.</p></div>
+<div class="pick"><h3>A beginner's guide to salah</h3><p>Step-by-step pictures (without faces) and transliteration help a lot.</p></div>
+<div class="pick"><h3>A prayer mat and a Qibla compass</h3><p>A light, washable mat they can use anywhere. See our <a href="best-prayer-mats.html">prayer mat guide</a>.</p></div>
+<div class="pick"><h3>Modest everyday wear</h3><p>A simple thobe, or a plain scarf and long cardigan, in a neutral colour.</p></div>
+<p><strong>The best gift is free:</strong> invite them to iftar, and introduce them to people at the mosque.</p>"""),
+ ("guides/order-by-dates-ramadan-eid-2027.html", "Planning", "Order-by dates for Ramadan and Eid 2027",
+  "When to order online so gifts arrive before Ramadan and Eid al-Fitr 2027.",
+  """<p>Ramadan 2027 is expected to start around 8 February and Eid al-Fitr around 10 March. Exact dates depend on the moon sighting.</p>
+{DISC}
+<h2>Suggested order-by dates</h2>
+<table><tr><th>Shipping type</th><th>For Ramadan</th><th>For Eid al-Fitr</th></tr>
+<tr><td>International standard (2 to 4 weeks)</td><td>by 10 January</td><td>by 8 February</td></tr>
+<tr><td>International express (5 to 10 days)</td><td>by 25 January</td><td>by 25 February</td></tr>
+<tr><td>Local / same country (2 to 5 days)</td><td>by 1 February</td><td>by 3 March</td></tr></table>
+<p>These are estimates. Always check the store's delivery estimate for your country, and allow extra time for customs.</p>"""),
+]
+for p, tag, t, d, _ in EXTRA:
+    GUIDES.append((p, tag, t, d))
+
 # ---------- Home ----------
 cards = "".join(
     f'<a class="card" href="{p}"><div class="tag">{tag}</div><h3>{t}</h3><p>{d}</p></a>'
@@ -227,6 +315,18 @@ privacy = """<main class="wrap"><article>
 <p>Questions about this policy: <a href="mailto:alnaader_2009@hotmail.com">alnaader_2009@hotmail.com</a></p>
 </article></main>"""
 write("privacy.html", page("Privacy policy | Amanah Picks", "Amanah Picks privacy policy.", privacy))
+
+
+# ---------- Extra guide pages ----------
+for p, tag, t, d, body in EXTRA:
+    html = f'<main class="wrap"><article>\n<div class="tag">{tag}</div>\n<h1>{t}</h1>\n' + body.replace("{DISC}", DISCLOSURE_LINE.format(root="../")) + '\n</article></main>'
+    write(p, page(f"{t} | Amanah Picks", d, html, root="../"))
+
+# ---------- Sitemap / robots ----------
+BASE = "https://alharrasifpv.github.io/amanahpicks-site/"
+urls = ["", "about.html", "disclosure.html", "privacy.html"] + [g[0] for g in GUIDES]
+write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{BASE}{u}</loc></url>\n" for u in urls) + "</urlset>\n")
+write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n")
 
 write(".nojekyll", "")
 write("README.md", "# Amanah Picks\n\nStatic site for Amanah Picks (halal gift guides). Plain HTML and CSS, served by GitHub Pages.\n")

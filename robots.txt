@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://alharrasifpv.github.io/amanahpicks-site/sitemap.xml

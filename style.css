@@ -28,3 +28,6 @@ article h2{margin-top:2em;border-bottom:1px solid var(--line);padding-bottom:4px
 .pick .who{font-family:system-ui,sans-serif;font-size:.9rem;color:var(--muted)}
 footer{border-top:1px solid var(--line);padding:24px 0;font-family:system-ui,sans-serif;font-size:.85rem;color:var(--muted)}
 footer a{color:var(--muted)}
+table{border-collapse:collapse;width:100%;margin:1rem 0}
+th,td{border:1px solid #e5dccb;padding:.5rem;text-align:left}
+th{background:#f3ecdf}
