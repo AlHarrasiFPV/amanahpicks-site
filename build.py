@@ -31,7 +31,7 @@ def page(title, desc, body, root=""):
 <footer><div class="wrap">
 <p>&copy; 2026 Amanah Picks &middot; Honest, halal gift guides for Muslim families everywhere.
 <span class="ar">&middot; أمانة في كل توصية</span></p>
-<p><a href="{root}about.html">About</a> &middot; <a href="{root}disclosure.html">Affiliate disclosure</a></p>
+<p><a href="{root}about.html">About</a> &middot; <a href="{root}disclosure.html">Affiliate disclosure</a> &middot; <a href="{root}privacy.html">Privacy policy</a></p>
 </div></footer>
 </body>
 </html>
@@ -213,6 +213,19 @@ disc = """<main class="wrap"><article>
 <p>We do not promote alcohol, adult products, gambling, or interest-based finance, whatever the commission.</p>
 </article></main>"""
 write("disclosure.html", page("Affiliate disclosure | Amanah Picks", "How Amanah Picks uses affiliate links.", disc))
+
+privacy = """<main class="wrap"><article>
+<h1>Privacy policy</h1>
+<p>Last updated: 15 December 2026.</p>
+<p>Amanah Picks is a static website. We do not ask you to create an account, and we do not collect your name, email or payment details on this site.</p>
+<h2>Affiliate links and cookies</h2>
+<p>When you click an affiliate link, the store you visit (or its affiliate network) may set a cookie to record that you came from Amanah Picks, so we can be credited if you buy. Those cookies are controlled by the store or network under their own privacy policies.</p>
+<h2>Hosting</h2>
+<p>This site is hosted on GitHub Pages, which may log basic technical data such as IP addresses for security. See GitHub's privacy statement for details.</p>
+<h2>Contact</h2>
+<p>Questions about this policy: a contact email is coming soon.</p>
+</article></main>"""
+write("privacy.html", page("Privacy policy | Amanah Picks", "Amanah Picks privacy policy.", privacy))
 
 write(".nojekyll", "")
 write("README.md", "# Amanah Picks\n\nStatic site for Amanah Picks (halal gift guides). Plain HTML and CSS, served by GitHub Pages.\n")
