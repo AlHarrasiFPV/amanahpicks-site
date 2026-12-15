@@ -201,7 +201,7 @@ about = """<main class="wrap"><article>
 <li>We clearly disclose affiliate links.</li>
 </ul>
 <h2>Contact</h2>
-<p>Suggestions and corrections are welcome. A contact email is coming soon.</p>
+<p>Suggestions and corrections are welcome: <a href="mailto:alnaader_2009@hotmail.com">alnaader_2009@hotmail.com</a></p>
 </article></main>"""
 write("about.html", page("About | Amanah Picks", "About Amanah Picks and our halal, honest rules.", about))
 
@@ -223,7 +223,7 @@ privacy = """<main class="wrap"><article>
 <h2>Hosting</h2>
 <p>This site is hosted on GitHub Pages, which may log basic technical data such as IP addresses for security. See GitHub's privacy statement for details.</p>
 <h2>Contact</h2>
-<p>Questions about this policy: a contact email is coming soon.</p>
+<p>Questions about this policy: <a href="mailto:alnaader_2009@hotmail.com">alnaader_2009@hotmail.com</a></p>
 </article></main>"""
 write("privacy.html", page("Privacy policy | Amanah Picks", "Amanah Picks privacy policy.", privacy))
 
