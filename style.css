@@ -31,3 +31,5 @@ footer a{color:var(--muted)}
 table{border-collapse:collapse;width:100%;margin:1rem 0}
 th,td{border:1px solid #e5dccb;padding:.5rem;text-align:left}
 th{background:#f3ecdf}
+.btn{display:inline-block;background:#1f6f5c;color:#fff;padding:.55rem 1.1rem;border-radius:999px;text-decoration:none;font-weight:600}
+.btn:hover{background:#17584a}
