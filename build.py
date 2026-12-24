@@ -96,7 +96,9 @@ EXTRA = [
 <div class="pick"><h3>Musk</h3><p>Clean and soft; a safe gift if you don't know their taste.</p></div>
 <div class="pick"><h3>Oud</h3><p>Rich and woody; strong, so a little goes a long way.</p></div>
 <div class="pick"><h3>Rose and amber</h3><p>Warm and sweet; popular for Eid.</p></div>
-<p>We only link to attars the seller describes as alcohol-free, and we check each listing before adding it.</p>"""),
+<h2>Where to buy</h2>
+<div class="pick"><h3>Perfume oils at Emirates Oud (UK shop)</h3><p>Musk, oud and rose oils from Al Rehab, Lattafa and Ard Al Zaafaran, with small bottles from about &pound;3. The shop describes this collection as alcohol-free. Its other sections sell sprays, so stay in the perfume oil section and check the label.</p><p>Delivers to the UK, the US and selected European countries. Code <strong>NABILALHARRASI</strong> takes 5% off.</p><p><a class="btn" href="https://emiratesoud.co.uk/collections/perfume-oil?ref=nabilalharrasi" rel="sponsored nofollow noopener" target="_blank">See the perfume oils &rarr;</a></p></div>
+<p>We only link to attars the seller describes as alcohol-free. Listings change, so check the ingredients again before you pay.</p>"""),
  ("guides/iftar-host-gifts.html", "Ramadan", "Gifts for an iftar host",
   "Thoughtful gifts to bring when you're invited to iftar, from dates to serving sets.",
   """<p>Invited to iftar? A small gift thanks your host. The best ones get used every evening of Ramadan.</p>
